@@ -1,0 +1,65 @@
+2026-01-20 15:51:19.256 [main] INFO  base.BaseTest - === Test Suite Started ===
+2026-01-20 15:51:19.299 [main] INFO  config.ConfigReader - Configuration properties loaded successfully
+2026-01-20 15:51:19.500 [main] INFO  utils.ExtentReportManager - Extent Reports initialized: test-output/extent-reports/AutomationReport_20260120_155119.html
+2026-01-20 15:51:19.503 [main] INFO  utils.ScreenshotUtil - Screenshot directory created: /Users/mehmetakcali/Desktop/ideasoft/test-output/screenshots
+2026-01-20 15:51:19.503 [main] INFO  base.BaseTest - Environment: TEST
+2026-01-20 15:51:19.503 [main] INFO  base.BaseTest - Browser: chrome
+2026-01-20 15:51:19.503 [main] INFO  base.BaseTest - Application URL: https://qatestcase.myideasoft.com/
+2026-01-20 15:51:19.568 [main] INFO  base.BaseTest - === Starting Test: testProductPurchaseFlow ===
+2026-01-20 15:51:19.571 [main] INFO  driver.DriverManager - Initializing chrome browser
+2026-01-20 15:51:25.737 [main] INFO  driver.DriverManager - WebDriver configured with timeouts and window settings
+2026-01-20 15:51:25.738 [main] INFO  driver.DriverManager - WebDriver initialized successfully
+2026-01-20 15:51:25.744 [main] INFO  base.BaseTest - WebDriver initialized successfully for test: testProductPurchaseFlow
+2026-01-20 15:51:33.502 [main] INFO  pages.base.BasePage - Navigated to URL: https://qatestcase.myideasoft.com/
+2026-01-20 15:51:33.503 [main] INFO  pages.base.BasePage - Navigated to home page: https://qatestcase.myideasoft.com/
+2026-01-20 15:51:36.575 [main] INFO  pages.base.BasePage - Element displayed status: true for locator: By.xpath: //img[contains(@src, '/uploads/logo.png')]
+2026-01-20 15:51:38.382 [main] INFO  utils.ScreenshotUtil - Screenshot captured successfully: /Users/mehmetakcali/Desktop/ideasoft/test-output/screenshots/Screenshot_Homepage displays_20260120_155138.png
+2026-01-20 15:51:40.311 [main] INFO  pages.base.BasePage - Sent keys 'ürün' to element: By.xpath: //form[@data-selector='search-form']//input
+2026-01-20 15:51:40.312 [main] INFO  pages.base.BasePage - Entered search keyword: ürün
+2026-01-20 15:51:50.130 [main] INFO  pages.base.BasePage - Clicked on element: By.xpath: //form[@data-selector='search-form']//button
+2026-01-20 15:51:50.130 [main] INFO  pages.base.BasePage - Clicked search button
+2026-01-20 15:51:52.469 [main] INFO  pages.base.BasePage - Found 4 elements for locator: By.xpath: //div[@class='showcase']
+2026-01-20 15:51:52.469 [main] INFO  pages.base.BasePage - Found 4 products in search results
+2026-01-20 15:51:52.828 [main] INFO  utils.ScreenshotUtil - Screenshot captured successfully: /Users/mehmetakcali/Desktop/ideasoft/test-output/screenshots/Screenshot_Search Result_20260120_155152.png
+2026-01-20 15:51:53.343 [main] INFO  pages.base.BasePage - Retrieved product info: ProductInfo(name=YeniUrun, price=11,00 TL)
+2026-01-20 15:51:53.343 [main] INFO  base.BaseTest - Selected Product: YeniUrun | Price: 11,00 TL
+2026-01-20 15:51:53.504 [main] INFO  pages.base.BasePage - Found 4 elements for locator: By.xpath: //div[@class='showcase']
+2026-01-20 15:51:53.504 [main] INFO  pages.base.BasePage - Found 4 products in search results
+2026-01-20 15:52:06.026 [main] INFO  pages.base.BasePage - Clicked on product at index: 0
+2026-01-20 15:52:06.489 [main] INFO  pages.base.BasePage - Element displayed status: true for locator: By.xpath: //div[@class='product-title']/h1
+2026-01-20 15:52:06.524 [main] INFO  pages.base.BasePage - Element displayed status: true for locator: By.xpath: //div[@class='product-buttons-row']//a
+2026-01-20 15:52:06.952 [main] INFO  pages.base.BasePage - Got text 'YeniUrun' from element: By.xpath: //div[@class='product-title']/h1
+2026-01-20 15:52:06.952 [main] INFO  pages.base.BasePage - Product name: YeniUrun
+2026-01-20 15:52:06.995 [main] INFO  pages.base.BasePage - Got text '11,00 TL' from element: By.xpath: //div[@class='product-price-old']
+2026-01-20 15:52:06.995 [main] INFO  pages.base.BasePage - Product price: 11,00 TL
+2026-01-20 15:52:07.315 [main] INFO  utils.ScreenshotUtil - Screenshot captured successfully: /Users/mehmetakcali/Desktop/ideasoft/test-output/screenshots/Screenshot_Product Detail Page_20260120_155207.png
+2026-01-20 15:52:07.990 [main] INFO  pages.base.BasePage - Set product quantity to: 5
+2026-01-20 15:52:08.205 [main] INFO  pages.base.BasePage - Scrolled to element: By.xpath: //div[@class='product-buttons-row']//a
+2026-01-20 15:52:08.206 [main] WARN  utils.WaitHelper - Using hard wait for 500 milliseconds
+2026-01-20 15:52:09.848 [main] INFO  pages.base.BasePage - Clicked on element: By.xpath: //div[@class='product-buttons-row']//a
+2026-01-20 15:52:09.848 [main] INFO  pages.base.BasePage - Clicked add to cart button
+2026-01-20 15:52:09.848 [main] INFO  pages.base.BasePage - Added product to cart with quantity: 5
+2026-01-20 15:52:11.008 [main] INFO  pages.base.BasePage - Element displayed status: true for locator: By.xpath: //*[contains(text(), 'SEPETİNİZE EKLENMİŞTİR') or contains(text(), 'sepetinize eklenmiştir')]
+2026-01-20 15:52:11.009 [main] INFO  pages.base.BasePage - Success message displayed: true
+2026-01-20 15:52:11.079 [main] INFO  pages.base.BasePage - Got text 'SEPETİNİZE EKLENMİŞTİR' from element: By.xpath: //*[contains(text(), 'SEPETİNİZE EKLENMİŞTİR') or contains(text(), 'sepetinize eklenmiştir')]
+2026-01-20 15:52:11.080 [main] INFO  pages.base.BasePage - Success message: SEPETİNİZE EKLENMİŞTİR
+2026-01-20 15:52:11.340 [main] INFO  pages.base.BasePage - Got text '5' from element: By.xpath: //div[@class='cart-amount']
+2026-01-20 15:52:11.652 [main] INFO  utils.ScreenshotUtil - Screenshot captured successfully: /Users/mehmetakcali/Desktop/ideasoft/test-output/screenshots/Screenshot_Product added to the Cart_20260120_155211.png
+2026-01-20 15:52:15.110 [main] INFO  pages.base.BasePage - Clicked on element: By.xpath: //a[@href='/sepet']
+2026-01-20 15:52:15.142 [main] INFO  pages.base.BasePage - Current URL: https://qatestcase.myideasoft.com/sepet
+2026-01-20 15:52:15.363 [main] INFO  pages.base.BasePage - Got attribute 'value' value '5' from element: By.xpath: //input[@data-selector='qty']
+2026-01-20 15:52:15.364 [main] INFO  pages.base.BasePage - Found 5 items in cart
+2026-01-20 15:52:15.564 [main] INFO  pages.base.BasePage - First item quantity: 5
+2026-01-20 15:52:15.628 [main] INFO  pages.base.BasePage - Got text 'YeniUrun' from element: By.xpath: //div[@class='cart-item-name']//a
+2026-01-20 15:52:15.628 [main] INFO  pages.base.BasePage - Product name: YeniUrun
+2026-01-20 15:52:15.845 [main] INFO  pages.base.BasePage - Got text '5' from element: By.xpath: //div[@class='cart-amount']
+2026-01-20 15:52:16.230 [main] INFO  utils.ScreenshotUtil - Screenshot captured successfully: /Users/mehmetakcali/Desktop/ideasoft/test-output/screenshots/Screenshot_Cart Page displays_20260120_155216.png
+2026-01-20 15:52:16.263 [main] INFO  pages.base.BasePage - Got text '55,00 TL' from element: By.xpath: //span[@data-selector='total-amount']
+2026-01-20 15:52:16.264 [main] INFO  pages.base.BasePage - Cart total price: 55,00 TL
+2026-01-20 15:52:16.264 [main] INFO  base.BaseTest - Product purchase flow validated successfully
+2026-01-20 15:52:16.302 [main] INFO  base.BaseTest - Test PASSED: testProductPurchaseFlow
+2026-01-20 15:52:16.429 [main] INFO  driver.DriverManager - WebDriver quit successfully
+2026-01-20 15:52:16.429 [main] INFO  base.BaseTest - === Test Completed: testProductPurchaseFlow ===
+2026-01-20 15:52:16.435 [main] INFO  base.BaseTest - === Test Suite Completed ===
+2026-01-20 15:52:16.927 [main] INFO  utils.ExtentReportManager - Extent Reports flushed successfully
+2026-01-20 15:52:16.928 [main] INFO  base.BaseTest - Extent Reports generated successfully
